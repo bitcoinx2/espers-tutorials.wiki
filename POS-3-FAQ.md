@@ -2,10 +2,6 @@
 
 ## What is a fork?
 
-## Will POS 3 give me more staking rewards?
-
-No. Maybe initially because not everybody will update their wallet in time, but theoretically the chance to generate a block through POS is the same as for POS 2.
-
 ## Until which date do I have to update my wallet?
 
 The fork happens on 17/08/2018.
@@ -13,6 +9,10 @@ The fork happens on 17/08/2018.
 ## How do I update my wallet?
 
 ## What happens if I don't update my wallet?
+
+## Will POS 3 give me more staking rewards?
+
+No. Maybe initially because not everybody will update their wallet in time, but theoretically the chance to generate a block through POS is the same as for POS 2.
 
 ## Is there a risk to lose my balance?
 
