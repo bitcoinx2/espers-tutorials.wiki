@@ -10,7 +10,7 @@ In this case it means that your wallet and your mining processes will stop worki
 
 ## Until which date do I have to update my wallet?
 
-The fork happens on 17/08/2018.
+The fork happens on 2018-08-31.
 
 ## How do I update my wallet?
 
