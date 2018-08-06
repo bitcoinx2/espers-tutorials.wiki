@@ -1,6 +1,6 @@
 # Dependencies
 
-## Ubuntu 18.04 LTS, Linux Mint 19
+## Debian 9 "Stretch", Ubuntu 18.04 LTS, Linux Mint 19
 
 For GUI and headless, as root: 
 * `apt-get install --no-install-recommends git g++ lib{boost{,-{system,filesystem,program-options,thread}},miniupnpc,ssl1.0,db++}-dev`
