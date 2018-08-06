@@ -2,7 +2,7 @@
 
 See https://github.com/bitcoinx2/tutorials/wiki/Proof-of-Stake
 
-The most notable difference to the current POS 2 system is that the stake reward will be fixed, it will no longer depend on the last time you received a reward.
+The most notable difference of POS 3 to the current POS 2 system is that the stake reward will be fixed, it will no longer depend on the last time you received a reward.
 
 ## What is a fork?
 
