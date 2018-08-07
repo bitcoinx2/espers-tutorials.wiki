@@ -36,8 +36,6 @@ cd src/
 make -f makefile.unix
 ```
 
-**Note**: The headless compilation currently fails due to https://github.com/CryptoCoderz/Espers/issues/25
-
 ## Install
 
 For GUI, as root:
