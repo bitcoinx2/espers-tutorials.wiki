@@ -3,7 +3,7 @@
 ## Debian 9 "Stretch", Ubuntu 18.04 LTS, Linux Mint 19
 
 For GUI and headless, as root: 
-* `apt-get install --no-install-recommends git g++ lib{boost{,-{system,filesystem,program-options,thread}},miniupnpc,ssl1.0,db++}-dev`
+* `apt-get install --no-install-recommends git g++ lib{boost{,-{system,filesystem,program-options,thread}},miniupnpc,ssl1.0,db++,z}-dev`
 
 For GUI (additionally), as root: 
 * `apt-get install --no-install-recommends qt5-qmake qttools5-dev-tools qt5-default`
