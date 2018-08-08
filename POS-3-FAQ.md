@@ -2,7 +2,7 @@
 
 See https://github.com/bitcoinx2/tutorials/wiki/Proof-of-Stake
 
-The most notable difference of POS 3 to the current POS 2 system is that the stake reward will be fixed, it will no longer depend on the last time you received a reward.
+The most notable difference of POS 3 to the current POS 2 system is that the stake reward will be fixed, it will no longer depend on the last time you received a reward. This means that there is a higher reward for keeping your system running 24/7.
 
 ## What is a fork?
 
@@ -27,7 +27,9 @@ You will end up on an abandoned chain along with all the other people who didn't
 
 ## Will POS 3 give me more staking rewards than POS 2?
 
-Yes and no. The total _amount_ you will be getting will be a slightly larger, but the stake _frequency_ will be the same. See https://github.com/bitcoinx2/tutorials/wiki/Proof-of-Stake for more info.
+The stake _frequency_ will be the same. The total _amount_ you are getting depends on the total time your system is staking. If you are online 24/7, the total reward you are getting will be larger than with POS 2! If you are only online rarely, you will be getting less than before. This serves as a motivation to set up a system that is running permanently to support the network.
+
+See https://github.com/bitcoinx2/tutorials/wiki/Proof-of-Stake for more info.
 
 ## Is there a risk to lose my balance?
 
