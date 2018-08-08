@@ -6,7 +6,7 @@ The most notable difference of POS 3 to the current POS 2 system is that the sta
 
 ## What is a fork?
 
-In this case it means that your wallet and your mining processes will stop working correctly unless you update the wallet to the newest version.
+A fork is a consensus change, a change in the way your wallet is handling the blockchain. In this case it means that your wallet and your mining processes will stop working correctly unless you update the wallet to the newest version.
 
 ## Until which date do I have to update my wallet?
 
