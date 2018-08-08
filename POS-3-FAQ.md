@@ -25,9 +25,9 @@ Your balance will stay the same because your keys are stored in the data directo
 
 You will end up on an abandoned chain along with all the other people who didn't update their wallet. You will not be able to send and receive coins, and if you mine blocks they will be on the wrong chain. You can fix this by updating to the new wallet, then everything will work again.
 
-## Will POS 3 give me more staking rewards?
+## Will POS 3 give me more staking rewards than POS 2?
 
-No. Maybe initially because not everybody will update their wallet in time, but theoretically the chance to generate a block through POS 3 is the same as for POS 2.
+Yes and no. The total _amount_ you will be getting will be a slightly larger, but the stake _frequency_ will be the same. See https://github.com/bitcoinx2/tutorials/wiki/Proof-of-Stake for more info.
 
 ## Is there a risk to lose my balance?
 
